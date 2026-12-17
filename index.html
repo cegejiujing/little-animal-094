@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>累了就想躲起来，你是哪种小动物 · 测个究竟</title>
+<title>累了就想躲起来，你是哪种小动物 · 别处来信</title>
 <meta name="description" content="二十四道小题，翻开动物图鉴，看看你是哪种小动物。">
-<meta property="og:title" content="累了就想躲起来，你是哪种小动物 · 测个究竟">
+<meta property="og:title" content="累了就想躲起来，你是哪种小动物 · 别处来信">
 <meta property="og:description" content="二十四道小题，测你是哪种小动物。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f3ead6'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%236e8b5e' stroke-width='4'/%3E%3Cpath d='M32 12v40' stroke='%23b08a4a' stroke-width='4'/%3E%3C/svg%3E">
@@ -391,8 +391,7 @@ canvas{width:100%;border:1px solid #d8cbb2;margin:16px 0}
 #result .dim{color:var(--theme)}
 #rimg{border:2px solid var(--theme)}
 .rname{color:var(--theme)}
-.rnick{font-family:var(--cg-serif);font-size:20px;color:var(--theme);margin:0 0 10px;letter-spacing:.08em}
-.contrast{background:var(--theme-soft);border-left:4px solid var(--theme);padding:14px 16px;line-height:1.8;border-radius:0 12px 12px 0;margin:18px 0}
+.contrast{background:var(--theme-soft);border-left:4px solid var(--theme);padding:14px 16px;line-height:1.8;margin:18px 0}
 .subtag{border-top:2px solid var(--theme-soft);border-bottom:2px solid var(--theme-soft)}
 .forward{margin:18px 0;line-height:1.8}
 .forward .gold{font-family:var(--cg-serif);font-size:19px;color:var(--theme);margin:0 0 6px}
@@ -426,10 +425,37 @@ canvas{clear:both;display:block;width:min(520px,100%);margin:20px auto}
 #result .nav{max-width:420px;margin-left:auto;margin-right:auto}
 }
 </style>
+<style>
+#result{--accent:var(--theme);--star-ink:var(--cg-ink);max-width:540px;margin:auto;--print:var(--cg-ink);--trim:var(--theme)}
+[data-share-zone]{margin:20px auto 26px;padding:10px;text-align:center;position:relative;background-color:var(--theme-soft);border:1px solid var(--trim);outline:1px solid var(--trim);outline-offset:-5px;box-shadow:0 9px 17px -13px #49331999}
+#result #rimg{float:none;display:block;width:100%;max-height:39svh;aspect-ratio:3/2;object-fit:contain;margin:0 auto;border:none}
+#rname{border:none;padding:0;margin:19px 0 4px;font:bold clamp(28px,8.8vw,42px)/1.3 var(--cg-serif);text-wrap:balance;color:var(--print)}
+#rname.long{font-size:clamp(21px,6.6vw,37px)}
+#alias{font:16px/1.6 var(--cg-serif);letter-spacing:.15em;color:var(--cg-ink-soft)}
+#slips{display:flex;justify-content:center;gap:2.6%;margin:17px 0}
+#slips span{background:var(--cg-paper);border-block:1px solid var(--trim);border-inline:1px dashed var(--trim);padding:5px 2%;font:bold clamp(12px,3.55vw,16px)/1.5 var(--cg-serif);box-shadow:0 2px 2px #45301514}
+#slips span:nth-child(2){transform:rotate(-2deg)}
+#line{margin:17px 5px 20px;font:600 clamp(16px,4.4vw,20px)/1.7 var(--cg-serif);text-wrap:balance}
+.rating{margin:0 7px;border-top:3px double var(--trim);display:flex;align-items:center;justify-content:space-between;text-align:left;padding:14px 4px 7px;font:bold 16px/1.5 var(--cg-serif);gap:4px}
+.rating small{display:block;font:12px/1.7 sans-serif;color:var(--cg-ink-soft)}
+#stars{display:flex;gap:3px;color:var(--star-ink)}
+#stars svg{width:clamp(15px,4.8vw,24px)}
+.imprint{width:40px;overflow-wrap:anywhere;font:bold 15px/1 var(--cg-serif);color:var(--cg-seal);border:2px solid;padding:3px;transform:rotate(4deg)}
+#misread{line-height:1.85;margin:10px 0 19px;text-wrap:pretty}
+#misread b{display:block;letter-spacing:.12em;margin-bottom:5px;color:var(--print)}
+#result .pair{border-block:1px solid var(--trim);gap:0}
+#result .pair>div{background:none;border:none;padding:12px 6px}
+#result .pair>div+div{border-left:1px dashed var(--trim);padding-left:14px}
+@media(max-width:400px){#result .pair>div+div{border-left:none;border-top:1px dashed var(--trim);padding-left:6px}}
+#result .contrast{border-radius:0}
+details{margin:20px 0}
+summary{cursor:pointer;font-weight:bold;padding:10px 0}
+#result canvas{display:block;max-width:100%;height:auto}
+</style>
 </head>
 <body class="cg-paper">
 <main class="wrap">
-<div class="brand"><span>测个究竟</span><span>动物图鉴</span></div>
+<div class="brand"><span>别处来信</span><span>动物图鉴</span></div>
 <section id="cover">
 <h1>累了就想躲起来，<br>你是哪种小动物</h1>
 <p class="sub">累了想躲、开心想分享、夜里最清醒——二十四道小题，翻开这本动物图鉴，看看你是哪一种。</p>
@@ -444,10 +470,22 @@ canvas{clear:both;display:block;width:min(520px,100%);margin:20px auto}
 <div class="nav"><button class="cg-cta cg-cta--line" id="prev">上一题</button></div>
 </section>
 <section id="result" class="hidden">
-<p class="dim">图鉴里的你</p>
+<article data-share-zone class="cg-paper">
 <img class="cover" id="rimg" alt="结果插画">
-<h2 class="rname" id="rname"></h2><p class="rnick" id="rnick"></p><p class="rtag" id="rtag"></p>
-<p class="rlong" id="rlong"></p><p class="contrast" id="tired"></p><p class="contrast" id="contrast"></p><p class="subtag" id="subtag"></p>
+<h2 class="rname" id="rname"></h2>
+<div id="alias"></div>
+<div id="slips"></div>
+<p id="line"></p>
+<footer class="rating">
+<div><span id="indexName">躲起来指数</span><small>编辑部主观指数</small></div>
+<div id="stars" role="img"></div>
+<span class="imprint">别处来信</span>
+</footer>
+</article>
+<p class="subtag" id="subtag"></p>
+<details><summary>展开完整解读</summary>
+<p class="rtag" id="rtag"></p>
+<p class="rlong" id="rlong"></p><p class="contrast" id="tired"></p><p class="contrast" id="contrast"></p></details>
 <div class="forward"><p class="gold" id="forward"></p><p class="ask" id="ask"></p><button class="link" id="copy">复制转发文案</button><span id="copied"></span></div>
 <canvas id="card" width="900" height="1200"></canvas>
 <button class="cg-cta" id="save">保存分享卡</button>
@@ -671,12 +709,17 @@ canvas{clear:both;display:block;width:min(520px,100%);margin:20px auto}
 })(typeof window !== "undefined" ? window : globalThis);
 </script>
 <script>
-const DATA={"questions": [{"q": "累了一天，你想？", "opts": [{"t": "躲起来谁也不见", "p": 0, "s": 5}, {"t": "找朋友热闹一下", "p": 1, "s": 6}, {"t": "吃顿好的慢慢来", "p": 4, "s": 2}, {"t": "夜里再慢慢回血", "p": 7, "s": 0}]}, {"q": "陌生场合，你？", "opts": [{"t": "先观察再开口", "p": 3, "s": 7}, {"t": "主动找人聊", "p": 1, "s": 6}, {"t": "跟着熟人走", "p": 2, "s": 6}, {"t": "找个角落待着", "p": 5, "s": 0}]}, {"q": "被误解了，你？", "opts": [{"t": "不解释，懂的都懂", "p": 0, "s": 5}, {"t": "马上说清楚", "p": 1, "s": 3}, {"t": "记在心里慢慢消化", "p": 2, "s": 5}, {"t": "笑笑就过去了", "p": 6, "s": 4}]}, {"q": "晚上十一点，明天还要早起，你通常？", "opts": [{"t": "手机越刷越精神，根本不想睡", "p": 7, "s": 3}, {"t": "洗漱完，准时躺下", "p": 2, "s": 1}, {"t": "累了就睡，不累再待会儿", "p": 6, "s": 4}, {"t": "先眯一觉，醒了再说", "p": 4, "s": 0}]}, {"q": "开心时你会？", "opts": [{"t": "分享给所有人", "p": 1, "s": 6}, {"t": "只告诉亲近的人", "p": 2, "s": 0}, {"t": "自己偷偷乐", "p": 0, "s": 7}, {"t": "请大家吃一顿", "p": 6, "s": 1}]}, {"q": "朋友约你临时局，你？", "opts": [{"t": "说走就走", "p": 3, "s": 1}, {"t": "先问都有谁", "p": 2, "s": 5}, {"t": "看电量决定", "p": 0, "s": 4}, {"t": "大概率婉拒", "p": 5, "s": 7}]}, {"q": "明天要交的东西卡在最后一步，怎么都对不上，你通常先？", "opts": [{"t": "自己换个思路，琢磨出招", "p": 3, "s": 7}, {"t": "喊个朋友过来，一起想办法", "p": 1, "s": 6}, {"t": "先放一放，吃点东西再回来", "p": 4, "s": 6}, {"t": "查资料、翻记录，慢慢啃", "p": 7, "s": 3}]}, {"q": "下面哪件事最容易让你烦躁？", "opts": [{"t": "被催着表态", "p": 5, "s": 0}, {"t": "被冷落没人理", "p": 1, "s": 2}, {"t": "计划被打乱", "p": 2, "s": 3}, {"t": "一直被打扰", "p": 0, "s": 7}]}, {"q": "独处时你通常？", "opts": [{"t": "发呆放空最舒服", "p": 4, "s": 6}, {"t": "看书刷剧到深夜", "p": 7, "s": 0}, {"t": "整理房间收拾心情", "p": 2, "s": 3}, {"t": "给朋友发消息", "p": 1, "s": 6}]}, {"q": "别人夸你，你？", "opts": [{"t": "表面淡定心里开花", "p": 0, "s": 3}, {"t": "马上回夸回去", "p": 6, "s": 1}, {"t": "有点不好意思", "p": 2, "s": 5}, {"t": "笑着说谢谢", "p": 6, "s": 4}]}, {"q": "和好朋友因为一句玩笑闹了别扭，晚上回到家你通常？", "opts": [{"t": "先冷静几天，谁也别提", "p": 5, "s": 0}, {"t": "当天就发消息，把话说开", "p": 3, "s": 1}, {"t": "等对方先开口，自己先不提", "p": 2, "s": 5}, {"t": "睡一觉，明天就当没这回事", "p": 4, "s": 6}]}, {"q": "一顿晚饭吃了两个小时，大家还没有散场的意思，你现在最可能在做什么？", "opts": [{"t": "刚想起一个新话题，准备接着聊", "p": 1, "s": 6}, {"t": "换到感兴趣的那几个人旁边", "p": 3, "s": 0}, {"t": "看了好几次时间，准备找机会告辞", "p": 5, "s": 2}, {"t": "刚吃完饭时有点困，现在反而精神了", "p": 7, "s": 3}]}, {"q": "选个周末过法？", "opts": [{"t": "宅家躺平", "p": 0, "s": 4}, {"t": "探店打卡新鲜地", "p": 3, "s": 1}, {"t": "和老友小聚", "p": 6, "s": 2}, {"t": "夜市逛到半夜", "p": 7, "s": 1}]}, {"q": "被人看透心思，你？", "opts": [{"t": "有点不自在", "p": 3, "s": 5}, {"t": "无所谓，坦坦荡荡", "p": 1, "s": 4}, {"t": "赶紧转移话题", "p": 2, "s": 3}, {"t": "表面没事心里记下", "p": 5, "s": 7}]}, {"q": "朋友深夜发来一长段消息，说今天特别难，你通常先？", "opts": [{"t": "陪他待一会儿，不急着说话", "p": 4, "s": 6}, {"t": "帮他把事情捋一捋，出主意", "p": 3, "s": 7}, {"t": "约他出来，吃点好吃的再说", "p": 4, "s": 1}, {"t": "先回一句我在，默默陪着", "p": 5, "s": 2}]}, {"q": "新环境里你适应？", "opts": [{"t": "很快就混熟了", "p": 6, "s": 1}, {"t": "先摸清规则再说", "p": 3, "s": 7}, {"t": "慢慢来，不着急", "p": 4, "s": 2}, {"t": "只和一两个人亲近", "p": 0, "s": 5}]}, {"q": "忙完一整天，哪个瞬间最让你觉得值了？", "opts": [{"t": "有人跟你说，多亏有你", "p": 1, "s": 2}, {"t": "关上门，没人找你了", "p": 0, "s": 3}, {"t": "吃上热乎饭，窝进沙发", "p": 4, "s": 6}, {"t": "夜里安静下来，脑子里冒出新想法", "p": 7, "s": 3}]}, {"q": "事情堆到一起、手机消息一直跳的那个下午，你通常会？", "opts": [{"t": "把手机扣过去，谁也不回", "p": 5, "s": 0}, {"t": "找个朋友，吐槽一通再说", "p": 1, "s": 2}, {"t": "先大吃一顿，缓过来再说", "p": 4, "s": 6}, {"t": "熬到夜里，把事情一件件做完", "p": 7, "s": 5}]}, {"q": "周末和最亲近的人待一整天，你最舒服的过法是？", "opts": [{"t": "各忙各的，偶尔抬头说句话", "p": 0, "s": 5}, {"t": "黏在一起，干什么都一起", "p": 2, "s": 1}, {"t": "平时留点距离，有事什么都说", "p": 5, "s": 2}, {"t": "一起吃吃喝喝，舒服就行", "p": 6, "s": 4}]}, {"q": "几个朋友临时凑在一起准备一顿晚饭，厨房和客厅都有点乱，你会？", "opts": [{"t": "挽起袖子，哪里缺人就去哪里", "p": 1, "s": 6}, {"t": "看看现有食材，琢磨还能变出什么花样", "p": 7, "s": 3}, {"t": "问问大家有没有忌口，顺便把餐具摆好", "p": 2, "s": 6}, {"t": "找件不赶时间的活儿，慢慢做完", "p": 4, "s": 6}]}, {"q": "四个人住民宿分房间，你先挑哪一间？", "opts": [{"t": "靠窗的小间，能一个人发会儿呆", "p": 0, "s": 7}, {"t": "离客厅最近的，串门方便", "p": 1, "s": 6}, {"t": "和最熟的人挨着的那间", "p": 2, "s": 4}, {"t": "最安静的角落间，夜里不被吵", "p": 7, "s": 5}]}, {"q": "一个忙到没怎么休息的星期终于结束了，周六早上醒来，手机里没有任何待办，你会？", "opts": [{"t": "把通知关掉，今天先不约任何人", "p": 5, "s": 0}, {"t": "问问朋友有没有空，一起随便走走", "p": 6, "s": 1}, {"t": "看一眼时间，把被子重新拉上来", "p": 4, "s": 0}, {"t": "白天随便过，晚上给自己留点完整的时间", "p": 7, "s": 3}]}, {"q": "原本自由安排的周末，朋友突然提议大家一起出去住两天，你最想先确认什么？", "opts": [{"t": "有没有一段时间可以自己逛", "p": 3, "s": 0}, {"t": "平时最熟的那几个人去不去", "p": 2, "s": 1}, {"t": "大家能不能轻松玩，别把行程排太满", "p": 6, "s": 4}, {"t": "第二天早上是不是得特别早起", "p": 4, "s": 5}]}, {"q": "旅行最后一天，大家回到住处，发现明早的行程取消了，你会？", "opts": [{"t": "给熟悉的人留个位子，一起安静坐会儿", "p": 5, "s": 2}, {"t": "打开地图，找到一家刚才路过的有趣小店", "p": 3, "s": 0}, {"t": "把零食拿出来，让大家随便坐着聊聊", "p": 6, "s": 4}, {"t": "等大家睡了，再慢慢整理照片和今天的故事", "p": 7, "s": 3}]}], "results": [{"name": "猫", "tag": "亲近有度，累了自己找角落回血。", "img": "assets/result-cat.webp", "long": "朋友发消息问你去哪了，你隔了半天才回一个「在充电」。你不是躲人，是电量真的要见底了——找个没人打扰的角落窝着，谁也不用应付，满血了你自己会冒出来，还顺手带点吃的。你表达亲近的方式比较安静：不黏人、不吵人，愿意主动靠近的时候，才是真的把人放在心上了。", "tired": "电量不足时，连喜欢的人发来的消息，你都想晚点再回。", "tiredHide": [[0, 1], [17, 1]], "share": "亲近有度，累了找角落回血。", "nick": "角落充电派", "contrast": "表面谁也不理，其实只是电量要省着用，想亲近时你会自己靠近。", "forward": "我不是高冷，我只是在角落里充电。", "ask": "谁是那种消失半天、回血完才回你消息的人？", "fit": 6, "clash": 1, "fitWhy": "不催你、不黏你，待在旁边也不吵", "clashWhy": "一个想贴贴，一个想静静，电量对不上", "color": "#7a6aa8", "soft": "#efeaf6"}, {"name": "小狗", "tag": "热情写在脸上，陪伴就是表达。", "img": "assets/result-dog.webp", "long": "你身上有种小狗一样的热情。见到喜欢的人，脚步都会不自觉地快一点；朋友说今天过得不太好，你可能已经开始问「要不要出来吃点东西」。开心时你更愿意说出来，喜欢也愿意表达；朋友低落时，你常想陪他吃点东西、聊聊近况。你陪人的方式很直接：在场、回应、一起笑。记得偶尔也让人陪陪你，你值得被照顾。", "tired": "电量不足时，嘴上说今天累坏了，朋友一句「出来吃点东西」，你又有了点精神。", "tiredHide": [[0, 0], [17, 0]], "share": "热情写在脸上，陪伴就是表达。", "nick": "快乐分享派", "contrast": "看起来每天都乐呵呵，其实陪人这件事，你一向认真。", "forward": "快乐要说出来，喜欢也要。", "ask": "你身边有没有那种爱把快乐说出来的人？", "fit": 2, "clash": 0, "fitWhy": "你负责热闹，他负责安心，刚刚好", "clashWhy": "你越追，他越躲；他越躲，你越想追", "color": "#d98a3d", "soft": "#fbeedd"}, {"name": "兔子", "tag": "心思细，安全感来自熟悉的人。", "img": "assets/result-rabbit.webp", "long": "陌生场合你习惯先跟着熟人走，确认身边有熟悉的人，才慢慢放松下来；临时组局，你总想先问问都有谁。熟悉的人面前你更放得开：话多、爱笑，愿意黏在一起待一整天。计划忽然被打乱时你容易烦躁，被夸时又有点不好意思——你的安全感不来自热闹，来自熟悉。被你放进熟悉圈的人，都是经过时间筛选的。", "tired": "电量不足时，你越累越想回到熟悉的人身边，哪怕两个人一句话也不说。", "tiredHide": [[21, 0]], "share": "心思细，安全感来自熟悉的人。", "nick": "熟悉圈长情派", "contrast": "表面胆子小，其实认准的人和地方，你愿意陪很久。", "forward": "我不是慢热，我是先确认这里安全。", "ask": "你的熟悉圈里，都有谁？", "fit": 1, "clash": 3, "fitWhy": "他的热情让你更愿意放松一点", "clashWhy": "一个爱留白，一个想确定", "color": "#d97b9a", "soft": "#fbe9ef"}, {"name": "狐狸", "tag": "好奇心重，爱琢磨新招，不喜欢被看透。", "img": "assets/result-fox.webp", "long": "新开的店、新出的玩法，你常想去看看、试一试。朋友卡住时，你愿意陪他换个角度琢磨，也会先想想还有没有别的走法。你不太把底牌亮出来，问你怎么想的，你笑笑说「再看看」。你更喜欢先观察、先试探；只是偶尔也让亲近的人看看你的真心，他们等很久了。", "tired": "电量不足时，你先找个安静地方待一会儿；等缓过来，脑子又开始惦记没试过的小事。", "tiredHide": [[21, 1]], "share": "好奇心重，不喜欢被看透。", "nick": "好奇探路派", "contrast": "表面不急着表态，其实你已经在心里琢磨别的走法了。", "forward": "我不急着说，是想先看看还有哪些走法。", "ask": "你身边谁最爱先琢磨别的走法？", "fit": 7, "clash": 2, "fitWhy": "深夜都爱琢磨，聊起来不缺话题", "clashWhy": "你留三分神秘，他要十分确定", "color": "#b85c38", "soft": "#f7e8df"}, {"name": "熊猫", "tag": "松弛慢活，不争不抢，节奏自成一派。", "img": "assets/result-panda.webp", "long": "累了一天，你先想着吃顿好的、慢慢来；事情卡住时，你也习惯先放一放，吃点东西再回来。你的节奏不跟别人比：困了先眯一觉，醒了再说；周末和亲近的人吃吃喝喝，舒服就行。你不是没上进心，是更愿意先分清什么值得赶、什么不值得。你的慢，是你的节奏。", "tired": "电量不足时，你先解决吃饭和睡觉，人生大事等醒了再说。", "tiredHide": [[17, 3]], "share": "松弛慢活，节奏自成一派。", "nick": "慢活自在派", "contrast": "表面不争不抢，其实你更愿意先想想什么值得赶、什么不值得。", "forward": "卷不动了，我先吃口饭。", "ask": "你是羡慕慢生活，还是根本慢不下来？", "fit": 6, "clash": 7, "fitWhy": "两个慢活派，待在一起不费电", "clashWhy": "一个午睡续命，一个半夜开机，作息错位", "color": "#6e8b5e", "soft": "#eaf0e2"}, {"name": "刺猬", "tag": "外冷内软，防备心强，认定了就卸下刺。", "img": "assets/result-hedgehog.webp", "long": "刚认识你的人会觉得你有点难接近：话不多，不轻易表态，热闹的局待久了，你就想找机会告辞。被催着表态、被人看透心思，都会让你不自在。但你对亲近的人并不疏远——平时留点距离，真有事的时候，更愿意把心里话说出来。你的刺是盔甲，不是武器；你只是需要时间确认，对面的人值不值得你把柔软露出来。", "tired": "电量不足时，连解释自己为什么累，你都觉得费劲。", "tiredHide": [[2, 1]], "share": "外冷内软，认定了就卸下刺。", "nick": "慢热但真心", "contrast": "表面不好接近，其实认定了，你更愿意把刺收起来。", "forward": "我的刺是盔甲，不是武器。", "ask": "谁的真心，是你花了很久才看见的？", "fit": 0, "clash": 1, "fitWhy": "都懂边界，靠近也不用解释", "clashWhy": "热情一扑过来，刺全竖起来了", "color": "#8a6d4f", "soft": "#f1e8dc"}, {"name": "水豚", "tag": "更愿意慢慢相处，喜欢舒服的节奏。", "img": "assets/result-capybara.webp", "long": "饭桌上话题停住的时候，你常愿意先接一句、换个轻松话题；和熟人待在一起，你更愿意让大家按舒服的节奏相处，一起吃吃喝喝，舒服就行。你希望大家不用端着，怎么舒服怎么来。你不是没有情绪，只是不急着让每件小事都变成大事。", "tired": "电量不足时，你更愿意和熟人随便坐坐，把节奏慢下来。", "tiredHide": [[0, 0]], "share": "喜欢舒服的节奏，慢慢相处。", "nick": "慢慢相处派", "contrast": "表面不急着表态，其实只是不想把小事变成大事。", "forward": "别慌，先坐下，慢慢说。", "ask": "谁最爱让大家慢慢坐下聊聊？", "fit": 4, "clash": 3, "fitWhy": "都喜欢舒服的节奏，待在一起不费电", "clashWhy": "一个什么都摊开，一个偏要留三分", "color": "#5f968c", "soft": "#e2f0ec"}, {"name": "猫头鹰", "tag": "喜欢夜里的安静，越夜越想待着。", "img": "assets/result-owl.webp", "long": "白天的你话不多，更愿意先听一听；一到夜里安静下来，你更愿意慢慢想白天没想通的事，也常惦记没试过的小想法。你不轻易表态，更喜欢想一想再开口。只是偶尔也早点睡，夜里想事的人也需要充电。", "tired": "电量不足时，你白天只想把事情应付过去，等夜里安静下来，才终于有自己的时间。", "tiredHide": [[3, 1]], "share": "喜欢夜里的安静，越夜越想待着。", "nick": "深夜想事派", "contrast": "表面白天没精神，其实真正的你，夜里才开机。", "forward": "白天是待机，夜里才是我。", "ask": "你是早睡派，还是越夜越想待着派？", "fit": 3, "clash": 2, "fitWhy": "深夜都爱想事情，聊得来", "clashWhy": "一个半夜开机，一个早睡早起，时差对不上", "color": "#4f6391", "soft": "#e6ebf5"}]};
+const DATA={"questions": [{"q": "累了一天，你想？", "opts": [{"t": "躲起来谁也不见", "p": 0, "s": 5}, {"t": "找朋友热闹一下", "p": 1, "s": 6}, {"t": "吃顿好的慢慢来", "p": 4, "s": 2}, {"t": "夜里再慢慢回血", "p": 7, "s": 0}]}, {"q": "陌生场合，你？", "opts": [{"t": "先观察再开口", "p": 3, "s": 7}, {"t": "主动找人聊", "p": 1, "s": 6}, {"t": "跟着熟人走", "p": 2, "s": 6}, {"t": "找个角落待着", "p": 5, "s": 0}]}, {"q": "被误解了，你？", "opts": [{"t": "不解释，懂的都懂", "p": 0, "s": 5}, {"t": "马上说清楚", "p": 1, "s": 3}, {"t": "记在心里慢慢消化", "p": 2, "s": 5}, {"t": "笑笑就过去了", "p": 6, "s": 4}]}, {"q": "晚上十一点，明天还要早起，你通常？", "opts": [{"t": "手机越刷越精神，根本不想睡", "p": 7, "s": 3}, {"t": "洗漱完，准时躺下", "p": 2, "s": 1}, {"t": "累了就睡，不累再待会儿", "p": 6, "s": 4}, {"t": "先眯一觉，醒了再说", "p": 4, "s": 0}]}, {"q": "开心时你会？", "opts": [{"t": "分享给所有人", "p": 1, "s": 6}, {"t": "只告诉亲近的人", "p": 2, "s": 0}, {"t": "自己偷偷乐", "p": 0, "s": 7}, {"t": "请大家吃一顿", "p": 6, "s": 1}]}, {"q": "朋友约你临时局，你？", "opts": [{"t": "说走就走", "p": 3, "s": 1}, {"t": "先问都有谁", "p": 2, "s": 5}, {"t": "看电量决定", "p": 0, "s": 4}, {"t": "大概率婉拒", "p": 5, "s": 7}]}, {"q": "明天要交的东西卡在最后一步，怎么都对不上，你通常先？", "opts": [{"t": "自己换个思路，琢磨出招", "p": 3, "s": 7}, {"t": "喊个朋友过来，一起想办法", "p": 1, "s": 6}, {"t": "先放一放，吃点东西再回来", "p": 4, "s": 6}, {"t": "查资料、翻记录，慢慢啃", "p": 7, "s": 3}]}, {"q": "下面哪件事最容易让你烦躁？", "opts": [{"t": "被催着表态", "p": 5, "s": 0}, {"t": "被冷落没人理", "p": 1, "s": 2}, {"t": "计划被打乱", "p": 2, "s": 3}, {"t": "一直被打扰", "p": 0, "s": 7}]}, {"q": "独处时你通常？", "opts": [{"t": "发呆放空最舒服", "p": 4, "s": 6}, {"t": "看书刷剧到深夜", "p": 7, "s": 0}, {"t": "整理房间收拾心情", "p": 2, "s": 3}, {"t": "给朋友发消息", "p": 1, "s": 6}]}, {"q": "别人夸你，你？", "opts": [{"t": "表面淡定心里开花", "p": 0, "s": 3}, {"t": "马上回夸回去", "p": 6, "s": 1}, {"t": "有点不好意思", "p": 2, "s": 5}, {"t": "笑着说谢谢", "p": 6, "s": 4}]}, {"q": "和好朋友因为一句玩笑闹了别扭，晚上回到家你通常？", "opts": [{"t": "先冷静几天，谁也别提", "p": 5, "s": 0}, {"t": "当天就发消息，把话说开", "p": 3, "s": 1}, {"t": "等对方先开口，自己先不提", "p": 2, "s": 5}, {"t": "睡一觉，明天就当没这回事", "p": 4, "s": 6}]}, {"q": "一顿晚饭吃了两个小时，大家还没有散场的意思，你现在最可能在做什么？", "opts": [{"t": "刚想起一个新话题，准备接着聊", "p": 1, "s": 6}, {"t": "换到感兴趣的那几个人旁边", "p": 3, "s": 0}, {"t": "看了好几次时间，准备找机会告辞", "p": 5, "s": 2}, {"t": "刚吃完饭时有点困，现在反而精神了", "p": 7, "s": 3}]}, {"q": "选个周末过法？", "opts": [{"t": "宅家躺平", "p": 0, "s": 4}, {"t": "探店打卡新鲜地", "p": 3, "s": 1}, {"t": "和老友小聚", "p": 6, "s": 2}, {"t": "夜市逛到半夜", "p": 7, "s": 1}]}, {"q": "被人看透心思，你？", "opts": [{"t": "有点不自在", "p": 3, "s": 5}, {"t": "无所谓，坦坦荡荡", "p": 1, "s": 4}, {"t": "赶紧转移话题", "p": 2, "s": 3}, {"t": "表面没事心里记下", "p": 5, "s": 7}]}, {"q": "朋友深夜发来一长段消息，说今天特别难，你通常先？", "opts": [{"t": "陪他待一会儿，不急着说话", "p": 4, "s": 6}, {"t": "帮他把事情捋一捋，出主意", "p": 3, "s": 7}, {"t": "约他出来，吃点好吃的再说", "p": 4, "s": 1}, {"t": "先回一句我在，默默陪着", "p": 5, "s": 2}]}, {"q": "新环境里你适应？", "opts": [{"t": "很快就混熟了", "p": 6, "s": 1}, {"t": "先摸清规则再说", "p": 3, "s": 7}, {"t": "慢慢来，不着急", "p": 4, "s": 2}, {"t": "只和一两个人亲近", "p": 0, "s": 5}]}, {"q": "忙完一整天，哪个瞬间最让你觉得值了？", "opts": [{"t": "有人跟你说，多亏有你", "p": 1, "s": 2}, {"t": "关上门，没人找你了", "p": 0, "s": 3}, {"t": "吃上热乎饭，窝进沙发", "p": 4, "s": 6}, {"t": "夜里安静下来，脑子里冒出新想法", "p": 7, "s": 3}]}, {"q": "事情堆到一起、手机消息一直跳的那个下午，你通常会？", "opts": [{"t": "把手机扣过去，谁也不回", "p": 5, "s": 0}, {"t": "找个朋友，吐槽一通再说", "p": 1, "s": 2}, {"t": "先大吃一顿，缓过来再说", "p": 4, "s": 6}, {"t": "熬到夜里，把事情一件件做完", "p": 7, "s": 5}]}, {"q": "周末和最亲近的人待一整天，你最舒服的过法是？", "opts": [{"t": "各忙各的，偶尔抬头说句话", "p": 0, "s": 5}, {"t": "黏在一起，干什么都一起", "p": 2, "s": 1}, {"t": "平时留点距离，有事什么都说", "p": 5, "s": 2}, {"t": "一起吃吃喝喝，舒服就行", "p": 6, "s": 4}]}, {"q": "几个朋友临时凑在一起准备一顿晚饭，厨房和客厅都有点乱，你会？", "opts": [{"t": "挽起袖子，哪里缺人就去哪里", "p": 1, "s": 6}, {"t": "看看现有食材，琢磨还能变出什么花样", "p": 7, "s": 3}, {"t": "问问大家有没有忌口，顺便把餐具摆好", "p": 2, "s": 6}, {"t": "找件不赶时间的活儿，慢慢做完", "p": 4, "s": 6}]}, {"q": "四个人住民宿分房间，你先挑哪一间？", "opts": [{"t": "靠窗的小间，能一个人发会儿呆", "p": 0, "s": 7}, {"t": "离客厅最近的，串门方便", "p": 1, "s": 6}, {"t": "和最熟的人挨着的那间", "p": 2, "s": 4}, {"t": "最安静的角落间，夜里不被吵", "p": 7, "s": 5}]}, {"q": "一个忙到没怎么休息的星期终于结束了，周六早上醒来，手机里没有任何待办，你会？", "opts": [{"t": "把通知关掉，今天先不约任何人", "p": 5, "s": 0}, {"t": "问问朋友有没有空，一起随便走走", "p": 6, "s": 1}, {"t": "看一眼时间，把被子重新拉上来", "p": 4, "s": 0}, {"t": "白天随便过，晚上给自己留点完整的时间", "p": 7, "s": 3}]}, {"q": "原本自由安排的周末，朋友突然提议大家一起出去住两天，你最想先确认什么？", "opts": [{"t": "有没有一段时间可以自己逛", "p": 3, "s": 0}, {"t": "平时最熟的那几个人去不去", "p": 2, "s": 1}, {"t": "大家能不能轻松玩，别把行程排太满", "p": 6, "s": 4}, {"t": "第二天早上是不是得特别早起", "p": 4, "s": 5}]}, {"q": "旅行最后一天，大家回到住处，发现明早的行程取消了，你会？", "opts": [{"t": "给熟悉的人留个位子，一起安静坐会儿", "p": 5, "s": 2}, {"t": "打开地图，找到一家刚才路过的有趣小店", "p": 3, "s": 0}, {"t": "把零食拿出来，让大家随便坐着聊聊", "p": 6, "s": 4}, {"t": "等大家睡了，再慢慢整理照片和今天的故事", "p": 7, "s": 3}]}], "results": [{"name": "猫", "tag": "亲近有度，累了自己找角落回血。", "img": "assets/result-cat.webp", "long": "朋友发消息问你去哪了，你隔了半天才回一个「在充电」。你不是躲人，是电量真的要见底了——找个没人打扰的角落窝着，谁也不用应付，满血了你自己会冒出来，还顺手带点吃的。你表达亲近的方式比较安静：不黏人、不吵人，愿意主动靠近的时候，才是真的把人放在心上了。", "tired": "电量不足时，连喜欢的人发来的消息，你都想晚点再回。", "tiredHide": [[0, 1], [17, 1]], "share": {"stars": 5, "slips": ["角落充电", "亲近有度", "自己靠近"], "line": "我不是高冷，我只是在角落里充电。", "alias": "角落充电派"}, "nick": "角落充电派", "contrast": "表面谁也不理，其实只是电量要省着用，想亲近时你会自己靠近。", "forward": "我不是高冷，我只是在角落里充电。", "ask": "谁是那种消失半天、回血完才回你消息的人？", "fit": 6, "clash": 1, "fitWhy": "不催你、不黏你，待在旁边也不吵", "clashWhy": "一个想贴贴，一个想静静，电量对不上", "color": "#7a6aa8", "soft": "#efeaf6"}, {"name": "小狗", "tag": "热情写在脸上，陪伴就是表达。", "img": "assets/result-dog.webp", "long": "你身上有种小狗一样的热情。见到喜欢的人，脚步都会不自觉地快一点；朋友说今天过得不太好，你可能已经开始问「要不要出来吃点东西」。开心时你更愿意说出来，喜欢也愿意表达；朋友低落时，你常想陪他吃点东西、聊聊近况。你陪人的方式很直接：在场、回应、一起笑。记得偶尔也让人陪陪你，你值得被照顾。", "tired": "电量不足时，嘴上说今天累坏了，朋友一句「出来吃点东西」，你又有了点精神。", "tiredHide": [[0, 0], [17, 0]], "share": {"stars": 1, "slips": ["喜形于色", "快乐分享", "认真陪伴"], "line": "快乐要说出来，喜欢也要。", "alias": "快乐分享派"}, "nick": "快乐分享派", "contrast": "看起来每天都乐呵呵，其实陪人这件事，你一向认真。", "forward": "快乐要说出来，喜欢也要。", "ask": "你身边有没有那种爱把快乐说出来的人？", "fit": 2, "clash": 0, "fitWhy": "你负责热闹，他负责安心，刚刚好", "clashWhy": "你越追，他越躲；他越躲，你越想追", "color": "#d98a3d", "soft": "#fbeedd"}, {"name": "兔子", "tag": "心思细，安全感来自熟悉的人。", "img": "assets/result-rabbit.webp", "long": "陌生场合你习惯先跟着熟人走，确认身边有熟悉的人，才慢慢放松下来；临时组局，你总想先问问都有谁。熟悉的人面前你更放得开：话多、爱笑，愿意黏在一起待一整天。计划忽然被打乱时你容易烦躁，被夸时又有点不好意思——你的安全感不来自热闹，来自熟悉。被你放进熟悉圈的人，都是经过时间筛选的。", "tired": "电量不足时，你越累越想回到熟悉的人身边，哪怕两个人一句话也不说。", "tiredHide": [[21, 0]], "share": {"stars": 4, "slips": ["心思细腻", "熟人才安心", "长情陪伴"], "line": "我不是慢热，我是先确认这里安全。", "alias": "熟悉圈长情派"}, "nick": "熟悉圈长情派", "contrast": "表面胆子小，其实认准的人和地方，你愿意陪很久。", "forward": "我不是慢热，我是先确认这里安全。", "ask": "你的熟悉圈里，都有谁？", "fit": 1, "clash": 3, "fitWhy": "他的热情让你更愿意放松一点", "clashWhy": "一个爱留白，一个想确定", "color": "#d97b9a", "soft": "#fbe9ef"}, {"name": "狐狸", "tag": "好奇心重，爱琢磨新招，不喜欢被看透。", "img": "assets/result-fox.webp", "long": "新开的店、新出的玩法，你常想去看看、试一试。朋友卡住时，你愿意陪他换个角度琢磨，也会先想想还有没有别的走法。你不太把底牌亮出来，问你怎么想的，你笑笑说「再看看」。你更喜欢先观察、先试探；只是偶尔也让亲近的人看看你的真心，他们等很久了。", "tired": "电量不足时，你先找个安静地方待一会儿；等缓过来，脑子又开始惦记没试过的小事。", "tiredHide": [[21, 1]], "share": {"stars": 3, "slips": ["好奇探路", "另想新招", "不急表态"], "line": "我不急着说，是想先看看还有哪些走法。", "alias": "好奇探路派"}, "nick": "好奇探路派", "contrast": "表面不急着表态，其实你已经在心里琢磨别的走法了。", "forward": "我不急着说，是想先看看还有哪些走法。", "ask": "你身边谁最爱先琢磨别的走法？", "fit": 7, "clash": 2, "fitWhy": "深夜都爱琢磨，聊起来不缺话题", "clashWhy": "你留三分神秘，他要十分确定", "color": "#b85c38", "soft": "#f7e8df"}, {"name": "熊猫", "tag": "松弛慢活，不争不抢，节奏自成一派。", "img": "assets/result-panda.webp", "long": "累了一天，你先想着吃顿好的、慢慢来；事情卡住时，你也习惯先放一放，吃点东西再回来。你的节奏不跟别人比：困了先眯一觉，醒了再说；周末和亲近的人吃吃喝喝，舒服就行。你不是没上进心，是更愿意先分清什么值得赶、什么不值得。你的慢，是你的节奏。", "tired": "电量不足时，你先解决吃饭和睡觉，人生大事等醒了再说。", "tiredHide": [[17, 3]], "share": {"stars": 2, "slips": ["松弛慢活", "不争不抢", "自有节奏"], "line": "卷不动了，我先吃口饭。", "alias": "慢活自在派"}, "nick": "慢活自在派", "contrast": "表面不争不抢，其实你更愿意先想想什么值得赶、什么不值得。", "forward": "卷不动了，我先吃口饭。", "ask": "你是羡慕慢生活，还是根本慢不下来？", "fit": 6, "clash": 7, "fitWhy": "两个慢活派，待在一起不费电", "clashWhy": "一个午睡续命，一个半夜开机，作息错位", "color": "#6e8b5e", "soft": "#eaf0e2"}, {"name": "刺猬", "tag": "外冷内软，防备心强，认定了就卸下刺。", "img": "assets/result-hedgehog.webp", "long": "刚认识你的人会觉得你有点难接近：话不多，不轻易表态，热闹的局待久了，你就想找机会告辞。被催着表态、被人看透心思，都会让你不自在。但你对亲近的人并不疏远——平时留点距离，真有事的时候，更愿意把心里话说出来。你的刺是盔甲，不是武器；你只是需要时间确认，对面的人值不值得你把柔软露出来。", "tired": "电量不足时，连解释自己为什么累，你都觉得费劲。", "tiredHide": [[2, 1]], "share": {"stars": 5, "slips": ["外冷内软", "先护好心", "熟了收刺"], "line": "我的刺是盔甲，不是武器。", "alias": "慢热但真心"}, "nick": "慢热但真心", "contrast": "表面不好接近，其实认定了，你更愿意把刺收起来。", "forward": "我的刺是盔甲，不是武器。", "ask": "谁的真心，是你花了很久才看见的？", "fit": 0, "clash": 1, "fitWhy": "都懂边界，靠近也不用解释", "clashWhy": "热情一扑过来，刺全竖起来了", "color": "#8a6d4f", "soft": "#f1e8dc"}, {"name": "水豚", "tag": "更愿意慢慢相处，喜欢舒服的节奏。", "img": "assets/result-capybara.webp", "long": "饭桌上话题停住的时候，你常愿意先接一句、换个轻松话题；和熟人待在一起，你更愿意让大家按舒服的节奏相处，一起吃吃喝喝，舒服就行。你希望大家不用端着，怎么舒服怎么来。你不是没有情绪，只是不急着让每件小事都变成大事。", "tired": "电量不足时，你更愿意和熟人随便坐坐，把节奏慢下来。", "tiredHide": [[0, 0]], "share": {"stars": 2, "slips": ["慢慢相处", "舒服优先", "大事化小"], "line": "别慌，先坐下，慢慢说。", "alias": "慢慢相处派"}, "nick": "慢慢相处派", "contrast": "表面不急着表态，其实只是不想把小事变成大事。", "forward": "别慌，先坐下，慢慢说。", "ask": "谁最爱让大家慢慢坐下聊聊？", "fit": 4, "clash": 3, "fitWhy": "都喜欢舒服的节奏，待在一起不费电", "clashWhy": "一个什么都摊开，一个偏要留三分", "color": "#5f968c", "soft": "#e2f0ec"}, {"name": "猫头鹰", "tag": "喜欢夜里的安静，越夜越想待着。", "img": "assets/result-owl.webp", "long": "白天的你话不多，更愿意先听一听；一到夜里安静下来，你更愿意慢慢想白天没想通的事，也常惦记没试过的小想法。你不轻易表态，更喜欢想一想再开口。只是偶尔也早点睡，夜里想事的人也需要充电。", "tired": "电量不足时，你白天只想把事情应付过去，等夜里安静下来，才终于有自己的时间。", "tiredHide": [[3, 1]], "share": {"stars": 4, "slips": ["夜里开机", "白天待机", "独享安静"], "line": "白天是待机，夜里才是我。", "alias": "深夜想事派"}, "nick": "深夜想事派", "contrast": "表面白天没精神，其实真正的你，夜里才开机。", "forward": "白天是待机，夜里才是我。", "ask": "你是早睡派，还是越夜越想待着派？", "fit": 3, "clash": 2, "fitWhy": "深夜都爱想事情，聊得来", "clashWhy": "一个半夜开机，一个早睡早起，时差对不上", "color": "#4f6391", "soft": "#e6ebf5"}]};
 const KEY="little-animal-progress-v1";
-let ans=JSON.parse(localStorage.getItem(KEY)||"[]");
+let ans=[];
+try {
+ const saved=JSON.parse(localStorage.getItem(KEY));
+ if(Array.isArray(saved)&&saved.length<DATA.questions.length&&
+    saved.every((a,j)=>Number.isInteger(a)&&DATA.questions[j].opts[a]))ans=saved;
+} catch {}
 let i=Math.min(ans.length,23);
 const $=id=>document.getElementById(id);
-function save(){localStorage.setItem(KEY,JSON.stringify(ans));$("clear").classList.toggle("hidden",!ans.length)}
+function save(){if(ans.length===DATA.questions.length)localStorage.removeItem(KEY);else localStorage.setItem(KEY,JSON.stringify(ans));$("clear").classList.toggle("hidden",!ans.length)}
 function show(id){["cover","quiz","result"].forEach(x=>$(x).classList.toggle("hidden",x!==id));window.scrollTo(0,0)}
 function render(){
  const q=DATA.questions[i];
@@ -706,43 +749,80 @@ function finish(){
  $("rimg").src=r.img;$("rname").textContent="你是一只"+r.name;$("rtag").textContent=r.tag;
  $("rlong").textContent=r.long;
  const res=$("result");res.style.setProperty("--theme",r.color);res.style.setProperty("--theme-soft",r.soft);
- $("rnick").textContent="「"+r.nick+"」";$("contrast").textContent=r.contrast;
+ $("contrast").textContent=r.contrast;
  const hideTired=(r.tiredHide||[]).some(([q,a])=>ans[q]===a);
  $("tired").textContent=hideTired?"":r.tired;$("tired").classList.toggle("hidden",hideTired);
  $("forward").textContent="「"+r.forward+"」";$("ask").textContent=r.ask;$("copied").textContent="";
  const fit=DATA.results[r.fit],clash=DATA.results[r.clash];
  $("subtag").innerHTML="最合拍："+fit.name+"「"+fit.nick+"」——"+r.fitWhy+"<br>最不对付："+clash.name+"「"+clash.nick+"」——"+r.clashWhy+"<br>你第二像"+r2.name+"："+r2.tag;
- curForward="我是一只"+r.name+"「"+r.nick+"」："+r.forward+" "+r.ask+" ——《累了就想躲起来，你是哪种小动物》· 测个究竟";
+ curForward="我是一只"+r.name+"「"+r.nick+"」："+r.forward+" "+r.ask+" ——《累了就想躲起来，你是哪种小动物》· 别处来信";
  show("result");
  if(window.CGJJPremium&&CGJJPremium.rite&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
   try{CGJJPremium.rite({variant:"cover",seal:"图鉴",sealShape:"round",caption:"翻开图鉴，找到你"})}catch(e){}
  }
- drawCard(r,r2);
+ drawCard(r);
 }
-function drawCard(r,r2){
- const c=$("card"),x=c.getContext("2d");
- x.fillStyle=r.soft;x.fillRect(0,0,900,1200);
- x.strokeStyle=r.color;x.lineWidth=4;x.strokeRect(36,36,828,1128);
- x.fillStyle="#2b2620";x.textAlign="center";
- x.font="28px sans-serif";x.fillText("测 个 究 竟",450,110);
- x.font="bold 72px serif";x.fillStyle=r.color;x.fillText("你是一只"+r.name,450,265);
- x.font="36px serif";x.fillText("「"+r.nick+"」",450,330);x.fillStyle="#2b2620";
- x.font="32px sans-serif";x.fillText(r.forward,450,400);
- x.font="30px sans-serif";x.fillStyle="#6d6252";
- x.fillText("最合拍："+DATA.results[r.fit].name+" · 最不对付："+DATA.results[r.clash].name+" · 第二像："+r2.name,450,470);
- x.font="26px sans-serif";x.fillStyle="#7a6f5e";
- x.fillText("累了就想躲起来，你是哪种小动物",450,1050);
- const img=new Image();img.onload=()=>{x.drawImage(img,150,520,600,400)};img.src=r.img;
+const starPath="M12 1.6 15.2 8.2 22.5 9.2 17.2 14.4 18.5 21.6 12 18.2 5.5 21.6 6.8 14.4 1.5 9.2 8.8 8.2Z";
+async function drawCard(r){
+ const {stars,slips,line,alias,misread}=r.share;
+ $("alias").textContent=alias;
+ $("slips").replaceChildren(...slips.map(t=>{
+   const el=document.createElement("span");el.textContent=t;return el;
+ }));
+ $("rname").classList.toggle("long",r.name.length>8);
+ $("line").textContent=line;
+ if(misread)$("misreadText").textContent=misread;
+ $("stars").setAttribute("aria-label",stars+"星，满分五星");
+ $("stars").innerHTML=Array.from({length:5},(_,i)=>
+   `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${starPath}" stroke="currentColor" stroke-width="1.4" fill="${i<stars?"currentColor":"none"}"/></svg>`).join("");
+ $("result").querySelector("details").open=false;
+ $("save").disabled=true;
+ const art=$("rimg"),premium=CGJJPremium.canvas;
+ const [texture]=await Promise.all([premium.loadTooth(),art.decode(),document.fonts.ready]);
+ const x=$("card").getContext("2d"),style=getComputedStyle($("result"));
+ const color=key=>style.getPropertyValue("--"+key).trim();
+ const ink=color("cg-ink"),print=color("print"),trim=color("trim"),seal=color("cg-seal");
+ function label(text,cx,cy,size,fill=ink,weight=400,max=760){
+   x.fillStyle=fill;x.font=weight+" "+size+"px "+color("cg-serif");
+   x.fillText(text,cx,cy,max);
+ }
+ x.textAlign="center";x.textBaseline="middle";
+ x.fillStyle=color("theme-soft");x.fillRect(0,0,900,1200);
+ premium.paintTooth(x,900,1200,texture,{strength:.4});
+ x.strokeStyle=trim;x.lineWidth=3;x.strokeRect(21,21,858,1158);
+ x.lineWidth=1;x.strokeRect(30,30,840,1140);
+ x.drawImage(art,45,45,810,540);
+ label($("rname").textContent,450,668,Math.min(84,750/r.name.length),print,700);
+ label(alias,450,744,38);
+ slips.forEach((slip,i)=>{
+   x.save();x.translate(450+(i-1)*249,837);if(i===1)x.rotate(-.035);
+   x.fillStyle=color("cg-paper");x.fillRect(-111,-36,222,72);
+   x.lineWidth=2;x.strokeStyle=trim;
+   x.beginPath();for(const y of [-36,36]){x.moveTo(-111,y);x.lineTo(111,y)}x.stroke();
+   x.strokeStyle=color("accent");x.setLineDash([6,5]);x.beginPath();for(const a of [-111,111]){x.moveTo(a,-36);x.lineTo(a,36)}x.stroke();
+   label(slip,0,2,35,ink,700,205);x.restore();
+ });
+ label(line,450,945,Math.min(43,778/line.length),ink,700,788);
+ x.fillStyle=color("accent");x.fillRect(72,1011,756,3);x.fillRect(72,1019,756,1);
+ x.textAlign="left";label($("indexName").textContent,77,1071,36,ink,700);
+ label("编辑部主观指数",77,1120,27);x.textAlign="center";
+ const star=new Path2D(starPath);
+ for(let i=0;i<5;i++){
+   x.save();x.translate(368+i*63,1061);x.scale(2.2,2.2);x.strokeStyle=x.fillStyle=color("star-ink");
+   if(i<stars)x.fill(star);x.stroke(star);x.restore();
+ }
+ x.save();x.translate(776,1090);x.rotate(.07);x.strokeStyle=seal;x.lineWidth=4;x.strokeRect(-47,-47,94,94);
+ [..."别处来信"].forEach((ch,i)=>label(ch,i%2?20:-20,i<2?-19:21,37,seal,700));x.restore();
+ $("save").disabled=false;
 }
-
 let curForward="";
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText(curForward);$("copied").textContent="已复制，去发给朋友吧"}catch(e){const t=document.createElement("textarea");t.value=curForward;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();$("copied").textContent="已复制，去发给朋友吧"}};
-$("start").onclick=()=>{if(ans.length>=24){finish()}else{i=Math.min(ans.length,23);show("quiz");render()}};
+$("start").onclick=()=>{i=ans.length;show("quiz");render()};
 $("prev").onclick=()=>{if(i>0){i--;render()}};
 $("again").onclick=()=>{ans=[];i=0;save();show("quiz");render()};
 function clearAll(){ans=[];i=0;localStorage.removeItem(KEY);$("clear").classList.add("hidden");show("cover")}
 $("clear").onclick=clearAll;$("clear2").onclick=clearAll;
-$("save").onclick=()=>{const a=document.createElement("a");a.download="你是哪种小动物.png";a.href=$("card").toDataURL("image/png");a.click()};
+$("save").onclick=()=>{const a=document.createElement("a");a.download="别处来信 · 你是哪种小动物.png";a.href=$("card").toDataURL("image/png");a.click()};
 save();
 </script>
 </body>
